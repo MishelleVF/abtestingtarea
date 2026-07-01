@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+numpy==1.24.4
+pandas==2.0.3
+scipy==1.10.1
+Flask==2.3.3
+
+scikit-surprise==1.1.4
+PlanOut==0.6.0
+torch==2.4.1
+
+ipykernel==6.29.5
